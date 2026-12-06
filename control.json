@@ -1,0 +1,26 @@
+{
+  "subject": "Магазин коньков",
+  "variant": 14,
+  "expected": {
+    "product": 5,
+    "size": 2,
+    "stock_item": 10,
+    "customer": 2,
+    "sales_order": 1,
+    "order_line": 1,
+    "total_available": null,
+    "historical_order_total": 114
+  },
+  "actual": {
+    "product": null,
+    "size": null,
+    "stock_item": null,
+    "customer": null,
+    "sales_order": null,
+    "order_line": null,
+    "total_available": null,
+    "historical_order_total": null
+  },
+  "rejected_coordinates": null,
+  "decisions": []
+}
